@@ -4,7 +4,7 @@ A.R.I. sigue tu brazo con una cámara web y lo reproduce en un brazo digital. Es
 
 **[Ver la página de A.R.I.](https://ari-tgada.github.io/)**
 
-**[Descargar A.R.I. 11.1 para Windows](https://github.com/ari-tgada/ari-tgada.github.io/releases/download/v11.1/ARI_11.1.exe)** (unos 140 MB)
+**[Descargar A.R.I. 11.2 para Windows](https://github.com/ari-tgada/ari-tgada.github.io/releases/download/v11.2/ARI_11.2.exe)** (unos 140 MB)
 
 ## Qué necesitas
 
@@ -17,15 +17,15 @@ A.R.I. sigue tu brazo con una cámara web y lo reproduce en un brazo digital. Es
 2. Ábrelo. Tarda unos segundos en aparecer.
 3. Sigue la calibración guiada.
 
-Windows puede avisar de que no conoce el programa, porque no está firmado. Para comprobar que tu copia es la original, abre PowerShell en su carpeta y ejecuta `Get-FileHash ARI_11.1.exe`. Tiene que salir:
+Windows puede avisar de que no conoce el programa, porque no está firmado. Para comprobar que tu copia es la original, abre PowerShell en su carpeta y ejecuta `Get-FileHash ARI_11.2.exe`. Tiene que salir:
 
 ```
-D454DB81356C3D3A1DEE21FEFE2F1723EE3193A0F1792D9F10CB6422305F0BE9
+D9997AD6090277FEF83EDCAABF8769969848719B94E394B497B1F6DA7DEDE456
 ```
 
 ## Privacidad
 
-A.R.I. 11.1 procesa la imagen en tu computadora y no la envía a nadie. Solo si tú lo aceptas en Ajustes > Compartir, envía los puntos de tus brazos y manos para mejorar la predicción; puedes apagarlo y borrarlo cuando quieras. [Privacidad y términos](https://ari-tgada.github.io/privacidad.html). Solo graba cuando tú lo pides, y las grabaciones se quedan en tu carpeta.
+A.R.I. 11.2 procesa la imagen en tu computadora y no la envía a nadie. Solo si tú lo aceptas en Ajustes > Compartir, envía los puntos de tus brazos y manos para mejorar la predicción; puedes apagarlo y borrarlo cuando quieras. [Privacidad y términos](https://ari-tgada.github.io/privacidad.html). Solo graba cuando tú lo pides, y las grabaciones se quedan en tu carpeta.
 
 ## Condiciones
 
