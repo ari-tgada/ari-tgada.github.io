@@ -14,7 +14,7 @@
   };
   const caja = document.createElement("div");
   caja.innerHTML = `
-    <button class="boton chat-abrir" type="button" aria-haspopup="dialog"><span aria-hidden="true">✦</span>¿Una idea?</button>
+    <button class="boton chat-abrir" type="button" aria-haspopup="dialog"><span aria-hidden="true">✦</span><span class="letrero">¿Una idea?</span></button>
     <section class="chat" role="dialog" aria-label="Chat de sugerencias" hidden>
       <header><img src="logo.svg" alt=""><div><strong>Sugerencias</strong><div class="gris" style="font-size:13px">Asistente automático</div></div>
         <button type="button" aria-label="Cerrar el chat">×</button></header>

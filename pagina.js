@@ -76,3 +76,64 @@ if (ARI.descarga) {
   dibujar();
   actualizar();
 })();
+
+// Selector de vistas: el mismo del programa. El video solo se carga y se mueve si se esta viendo.
+(() => {
+  const video = document.getElementById("video"), boton = document.getElementById("video-boton");
+  const selector = document.querySelector(".selector"), botones = [...selector.querySelectorAll("button")], pildora = selector.querySelector(".pildora");
+  let activo = !matchMedia("(prefers-reduced-motion: reduce)").matches, visible = false;
+
+  function mover() {
+    const b = botones.find((x) => x.getAttribute("aria-selected") === "true");
+    pildora.style.width = b.offsetWidth + "px";
+    pildora.style.transform = `translateX(${b.offsetLeft}px)`;
+  }
+  function actualizar() {
+    boton.textContent = activo ? "Pausar" : "Reproducir";
+    if (activo && visible) video.play().catch(() => {}); else video.pause();
+  }
+  function elegir(b, enfocar) {
+    botones.forEach((x) => { x.setAttribute("aria-selected", x === b); x.tabIndex = x === b ? 0 : -1; });
+    const id = b.dataset.vista;
+    video.poster = `medios/${id}.webp`;
+    video.src = `medios/${id}.mp4`;
+    video.setAttribute("aria-label", "Video del programa: " + b.firstChild.textContent);
+    document.getElementById("visor").setAttribute("aria-labelledby", b.id);
+    document.getElementById("vista-titulo").textContent = b.dataset.titulo;
+    document.getElementById("vista-texto").textContent = b.dataset.texto;
+    selector.scrollTo({ left: b.offsetLeft - (selector.clientWidth - b.offsetWidth) / 2, behavior: "smooth" });
+    if (enfocar) b.focus({ preventScroll: true });
+    mover();
+    actualizar();
+  }
+  botones.forEach((b, i) => {
+    b.tabIndex = b.getAttribute("aria-selected") === "true" ? 0 : -1;
+    b.onclick = () => elegir(b);
+    b.onkeydown = (e) => {
+      const paso = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (paso) { e.preventDefault(); elegir(botones[(i + paso + botones.length) % botones.length], true); }
+    };
+  });
+  boton.onclick = () => { activo = !activo; actualizar(); };
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; actualizar(); }, { threshold: 0.25 }).observe(video);
+  addEventListener("resize", mover);
+  document.fonts.ready.then(mover);
+  mover();
+})();
+
+// La portada se mueve un poco con el raton, como la vista del saco con tu cabeza.
+(() => {
+  const portada = document.querySelector(".portada");
+  if (!matchMedia("(hover: hover) and (prefers-reduced-motion: no-preference)").matches) return;
+  let x = 0, y = 0, a = 0, b = 0, pedido = 0;
+  function paso() {
+    a += (x - a) * 0.08; b += (y - b) * 0.08;
+    portada.style.setProperty("--x", a.toFixed(2) + "px");
+    portada.style.setProperty("--y", b.toFixed(2) + "px");
+    pedido = Math.abs(x - a) + Math.abs(y - b) > 0.1 ? requestAnimationFrame(paso) : 0;
+  }
+  portada.addEventListener("pointermove", (e) => {
+    x = (0.5 - e.clientX / innerWidth) * 44; y = (0.5 - e.clientY / innerHeight) * 26;
+    pedido = pedido || requestAnimationFrame(paso);
+  });
+})();
