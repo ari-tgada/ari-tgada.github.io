@@ -1,5 +1,8 @@
 // Version, boton de descarga y animacion del movimiento real.
 document.querySelectorAll("[data-version]").forEach((e) => { e.textContent = ARI.version; });
+document.querySelectorAll("[data-nueva]").forEach((e) => { e.textContent = ARI.desarrollo || ARI.version; });
+document.querySelectorAll("[data-desarrollo]").forEach((e) => { e.textContent = ARI.desarrollo; });
+document.querySelectorAll("[data-desarrollo-fila]").forEach((e) => { e.hidden = !ARI.desarrollo; });
 
 if (ARI.descarga) {
   const boton = document.getElementById("descarga");
