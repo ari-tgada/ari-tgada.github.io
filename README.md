@@ -4,9 +4,11 @@ A.R.I. sigue tu brazo con una cámara web y lo reproduce en un brazo digital. Es
 
 **[Ver la página de A.R.I.](https://ari-tgada.github.io/)**
 
-**[Descargar A.R.I. 11.3 para Windows](https://github.com/ari-tgada/ari-tgada.github.io/releases/download/v11.3/ARI_11.3.exe)** (unos 140 MB)
+**[Descargar A.R.I. 11.4 para Windows](https://github.com/ari-tgada/ari-tgada.github.io/releases/download/v11.4/ARI_11.4.exe)** (unos 140 MB)
 
-[Descargar la 11.4 beta](https://github.com/ari-tgada/ari-tgada.github.io/releases/download/v11.4/ARI_11.4.exe): versión de prueba, **puede fallar**.
+[Descargar la 11.5 beta](https://github.com/ari-tgada/ari-tgada.github.io/releases/download/v11.5/ARI_11.5.exe): versión de prueba, **puede fallar**.
+
+Todas las versiones que se pueden descargar, desde la 11, están en [la lista de versiones](https://ari-tgada.github.io/#versiones).
 
 ## Qué necesitas
 
@@ -19,11 +21,11 @@ A.R.I. sigue tu brazo con una cámara web y lo reproduce en un brazo digital. Es
 2. Ábrelo. Tarda unos segundos en aparecer.
 3. Sigue la calibración guiada.
 
-Windows puede avisar de que no conoce el programa, porque no está firmado. Para comprobar que tu copia es la original, abre PowerShell en su carpeta y ejecuta `Get-FileHash ARI_11.3.exe` (o `ARI_11.4.exe`). Tiene que salir:
+Windows puede avisar de que no conoce el programa, porque no está firmado. Para comprobar que tu copia es la original, abre PowerShell en su carpeta y ejecuta `Get-FileHash ARI_11.4.exe` (o `ARI_11.5.exe`). Tiene que salir:
 
 ```
-11.3       85728B81598705C73418D44D5239BDB1280B73AC9E251C6FC2548C6061BCF0FA
-11.4 beta  006F5F3EA7F3BF3F29E8831EFADC5378B613B7B43A57F68042E0E262FD7F8360
+11.4       006F5F3EA7F3BF3F29E8831EFADC5378B613B7B43A57F68042E0E262FD7F8360
+11.5 beta  2496E051C10E514D10EA53635F13418AC27CF623D48A8CC4AA8134F2FAD9F36F
 ```
 
 ## Privacidad
