@@ -8,7 +8,7 @@ A.R.I. sigue tu brazo con una cámara web y lo reproduce en un brazo digital. Es
 
 [Descargar la 11.5 beta](https://github.com/ari-tgada/ari-tgada.github.io/releases/download/v11.5/ARI_11.5.exe): versión de prueba, **puede fallar**.
 
-Todas las versiones que se pueden descargar, desde la 11, están en [la lista de versiones](https://ari-tgada.github.io/#versiones).
+Qué cambió en cada versión, desde la primera: [notas de versiones](https://ari-tgada.github.io/#notas).
 
 ## Qué necesitas
 
@@ -24,8 +24,8 @@ Todas las versiones que se pueden descargar, desde la 11, están en [la lista de
 Windows puede avisar de que no conoce el programa, porque no está firmado. Para comprobar que tu copia es la original, abre PowerShell en su carpeta y ejecuta `Get-FileHash ARI_11.4.exe` (o `ARI_11.5.exe`). Tiene que salir:
 
 ```
-11.4       006F5F3EA7F3BF3F29E8831EFADC5378B613B7B43A57F68042E0E262FD7F8360
-11.5 beta  2496E051C10E514D10EA53635F13418AC27CF623D48A8CC4AA8134F2FAD9F36F
+11.4       9DDEA9B150E0377972AC896F5FF19CA443E2FA1EA8327A58ED31E667FCA95A24
+11.5 beta  21484D627578E4996E6B87BBE7A49EC2FE2CF4E75B44A98339F9FF464A8626F7
 ```
 
 ## Privacidad
