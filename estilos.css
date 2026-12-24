@@ -80,9 +80,10 @@ h1{font-size:clamp(58px,9vw,124px);line-height:.92;letter-spacing:-.045em;font-w
 .nota{font-size:14px;color:#525252}.beta .nota{color:var(--suave);margin-top:10px;max-width:24em}
 .historial li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 32px;padding:22px 0;border-top:1px solid var(--linea)}
 .num{flex:0 0 150px;font:600 clamp(28px,3vw,40px)/1.1 var(--titulos);letter-spacing:-.02em;color:#FFF;white-space:nowrap}.que{flex:1 1 300px}
+.bajar{font-weight:600;color:var(--claro);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--medio);padding:8px 0}.bajar:hover{text-decoration-color:currentColor}.historial .pastilla{flex:0 0 auto}
 details .num{color:var(--suave)}summary{cursor:pointer;font-weight:600;color:var(--claro);padding:18px 0;border-block:1px solid var(--linea)}details[open] summary{margin-bottom:12px;border-bottom:0}
 #en-accion+.bloque{padding-top:0}
-#versiones{padding-top:0;gap:40px}#versiones details{margin-top:-40px}
+#versiones{padding-top:0;gap:40px}#versiones details{margin-top:0}
 .ruta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
 .ruta li{position:relative;border-top:2px solid #3A3A3A;padding-top:26px;display:flex;flex-direction:column;gap:10px}
 .ruta li::before{content:"";position:absolute;top:-9px;left:0;width:16px;height:16px;clip-path:var(--octo);background:#4A4A4A}.ruta .ahora::before{background:#FFF}.ruta .ahora{border-color:#FFF}.ruta p{color:var(--suave)}

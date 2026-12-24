@@ -1,6 +1,6 @@
 // Version, boton de descarga y animacion del movimiento real.
 document.querySelectorAll("[data-version]").forEach((e) => { e.textContent = ARI.version; });
-document.querySelectorAll("[data-nueva]").forEach((e) => { e.textContent = ARI.desarrollo || (ARI.beta ? ARI.beta + " beta" : ARI.version); });
+document.querySelectorAll("[data-nueva]").forEach((e) => { e.textContent = ARI.desarrollo ? `Versión ${ARI.desarrollo} en desarrollo` : `Nueva: versión ${ARI.beta ? ARI.beta + " beta" : ARI.version}`; });
 document.querySelectorAll("[data-desarrollo]").forEach((e) => { e.textContent = ARI.desarrollo; });
 document.querySelectorAll("[data-desarrollo-fila]").forEach((e) => { e.hidden = !ARI.desarrollo; });
 
@@ -11,6 +11,15 @@ if (ARI.beta && ARI.descargaBeta) {
   boton.href = ARI.descargaBeta;
   boton.textContent = "Descargar la beta " + ARI.beta;
 }
+
+document.querySelectorAll("[data-descargable]").forEach((fila) => {
+  const v = fila.dataset.descargable, enlace = document.createElement("a");
+  enlace.className = "bajar";
+  enlace.href = ARI.archivos.replaceAll("{}", v);
+  enlace.textContent = "Descargar";
+  enlace.setAttribute("aria-label", "Descargar A.R.I. " + v);
+  fila.append(enlace);
+});
 
 if (ARI.descarga) {
   const boton = document.getElementById("descarga");

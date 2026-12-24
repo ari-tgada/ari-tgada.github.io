@@ -34,7 +34,7 @@
 <div class="sala" aria-hidden="true"></div>
 <div class="ancho">
 <div class="dicho">
-<p class="estado"><span class="luz"></span><span>Versión <span data-nueva></span> en desarrollo</span></p>
+<p class="estado"><span class="luz"></span><span data-nueva></span></p>
 <h1><span>Mira.</span> <span>Entiende.</span> <span>Imita.</span></h1>
 <p class="entrada">Mueve el brazo frente a tu cámara web y un brazo digital lo copia. Sin guantes, sin sensores y sin mando.</p>
 <div class="botones"><a class="boton claro" href="#descargar">Descargar gratis</a><a class="boton borde" href="#en-accion">Verla en acción</a></div>
@@ -51,7 +51,7 @@
 <div class="selector" role="tablist" aria-label="Vistas de A.R.I."><span class="pildora" aria-hidden="true"></span><button type="button" role="tab" id="t-brazo" aria-controls="visor" aria-selected="false" data-vista="brazo" data-titulo="Si tú saludas, él saluda." data-texto="Hombro, codo, muñeca y cada dedo. Tu movimiento, copiado por un brazo robótico digital.">Brazo<kbd>V</kbd></button><button type="button" role="tab" id="t-objetos" aria-controls="visor" aria-selected="true" data-vista="objetos" data-titulo="Coge. Mueve. Lanza." data-texto="Cierra la mano para coger un objeto y ábrela en movimiento para lanzarlo. Los objetos caen, rebotan y chocan.">Entorno 3D<kbd>E</kbd></button><button type="button" role="tab" id="t-saco" aria-controls="visor" aria-selected="false" data-vista="saco" data-titulo="Pégale a un saco que no existe." data-texto="Cada golpe lo hace balancearse y girar. A.R.I. cuenta la fuerza de 0 a 100, los golpes y los combos.">Saco<kbd>B</kbd></button><button type="button" role="tab" id="t-ojos" aria-controls="visor" aria-selected="false" data-vista="ojos" data-titulo="Lo próximo: desde tus ojos." data-texto="Mueves la cabeza y la vista te sigue. Llega con la 11.5, que aún está en desarrollo y todavía no se puede descargar.">Primera persona</button></div>
 <div class="pie"><div aria-live="polite"><h3 id="vista-titulo">Coge. Mueve. Lanza.</h3><p id="vista-texto">Cierra la mano para coger un objeto y ábrela en movimiento para lanzarlo. Los objetos caen, rebotan y chocan.</p></div><button id="video-boton" class="boton borde" type="button">Pausar</button></div>
 </div>
-<p class="menuda">Videos y fotos sacados del propio programa, repitiendo movimientos grabados con una cámara web. Están hechos con la 11.5, en desarrollo: en la 11.3 algunas cosas se ven distintas.</p>
+<p class="menuda">Videos y fotos sacados del propio programa, repitiendo movimientos grabados con una cámara web. Están hechos con la 11.5 beta: en la 11.4 el saco se ve desde fuera.</p>
 </section>
 
 <section class="bloque">
@@ -117,7 +117,7 @@
 </div>
 <div class="caja beta" data-beta-caja hidden>
 <div><p class="mono">Versión de prueba</p><h3>A.R.I. <span data-beta></span> beta</h3></div>
-<p><strong>Aviso: está en fase beta y puede fallar.</strong> Trae los golpes rectos en el saco de boxeo y un diseño nuevo. La mano izquierda todavía se salta algún golpe. Si prefieres algo más probado, descarga la <span data-version></span>.</p>
+<p><strong>Aviso: está en fase beta y puede fallar.</strong> Trae el saco de boxeo en primera persona: la vista sigue tu cabeza. En combinaciones muy rápidas todavía se salta golpes. Si prefieres algo más probado, descarga la <span data-version></span>.</p>
 <div><a id="descarga-beta" class="boton borde">Descargar la beta</a><p class="nota">Al descargarla aceptas los <a href="privacidad.html">términos y la privacidad</a>.</p></div>
 </div>
 </div>
@@ -126,15 +126,17 @@
 <section id="versiones" class="bloque">
 <div class="cabeza"><h2>Empezó viendo dedos. Ahora pega puñetazos.</h2><p>Cada versión junta varios cambios, corrige errores y vuelve a intentarlo.</p></div>
 <ul class="historial">
-<li data-desarrollo-fila hidden><span class="num" data-desarrollo></span><span class="que">El saco, desde tus ojos: la vista sigue tu cabeza. Y la mano izquierda se salta menos golpes. Todavía no se puede descargar.</span><span class="pastilla">En desarrollo</span></li>
-<li><span class="num">11.4</span><span class="que">Los golpes rectos ya cuentan en el saco de boxeo, y diseño nuevo con anillos en octógono. Es una versión de prueba: puede fallar.</span><span class="pastilla">Beta</span></li>
-<li><span class="num">11.3</span><span class="que">Saco de boxeo con físicas: mide la fuerza, los golpes y los combos. Pulsa E y después B. La mano derecha se pierde menos.</span><span class="pastilla llena">Para descargar</span></li>
-<li><span class="num">11.2</span><span class="que">Entorno 3D abierto para todos (en pruebas): coge, mueve y lanza objetos con tus manos. Pulsa E.</span></li>
-<li><span class="num">11.1</span><span class="que">Si tú lo aceptas, comparte los puntos de tus brazos y manos para mejorar la predicción. Se apaga y se borra cuando quieras.</span></li>
+<li data-desarrollo-fila hidden><span class="num" data-desarrollo></span><span class="que">En camino. Todavía no se puede descargar.</span><span class="pastilla">En desarrollo</span></li>
+<li data-descargable="11.5"><span class="num">11.5</span><span class="que">El saco, desde tus ojos: la vista sigue tu cabeza y ves tu propia guardia. La mano izquierda se salta menos golpes. Es una versión de prueba: puede fallar.</span><span class="pastilla">Beta</span></li>
+<li data-descargable="11.4"><span class="num">11.4</span><span class="que">Los golpes rectos ya cuentan en el saco de boxeo, y diseño nuevo con anillos en octógono.</span><span class="pastilla llena">Actual</span></li>
+<li data-descargable="11.3"><span class="num">11.3</span><span class="que">Saco de boxeo con físicas: mide la fuerza, los golpes y los combos. Pulsa E y después B. La mano derecha se pierde menos.</span></li>
+<li data-descargable="11.2"><span class="num">11.2</span><span class="que">Entorno 3D abierto para todos (en pruebas): coge, mueve y lanza objetos con tus manos. Pulsa E.</span></li>
+<li data-descargable="11.1"><span class="num">11.1</span><span class="que">Si tú lo aceptas, comparte los puntos de tus brazos y manos para mejorar la predicción. Se apaga y se borra cuando quieras.</span></li>
+<li data-descargable="11"><span class="num">11</span><span class="que">La primera que se pudo descargar. Puntos propios en los brazos, predicción de movimiento, dos brazos, canasta y diana en el entorno 3D.</span></li>
 </ul>
-<details><summary>Ver todas las versiones, desde la primera mano detectada</summary>
+<p class="menuda">Las anteriores a la 11.4 se quedan aquí por si quieres compararlas, con sus fallos de entonces. Guarda cada una en su propia carpeta: si no, comparten ajustes.</p>
+<details><summary>Ver las versiones anteriores a la descarga, desde la primera mano detectada</summary>
 <ul class="historial">
-<li><span class="num">11</span><span class="que">Puntos propios en los brazos, predicción de movimiento, dos brazos, canasta y diana en el entorno 3D.</span></li>
 <li><span class="num">10.2</span><span class="que">La vista 3D se gira con el puño, lanzamientos mejor medidos, y grabaciones que se pausan y se ven más lento.</span></li>
 <li><span class="num">10</span><span class="que">Entorno digital 3D con objetos, detección más fluida y un solo archivo .exe.</span></li>
 <li><span class="num">9.9</span><span class="que">478 puntos en la cara y opción de grabar y repetir movimientos.</span></li>
