@@ -21,6 +21,17 @@ document.querySelectorAll("[data-descargable]").forEach((fila) => {
   fila.append(enlace);
 });
 
+// Un enlace a una nota (#nota-11-4) la abre.
+(() => {
+  const abrir = () => {
+    const nota = /^#nota-/.test(location.hash) && document.getElementById(location.hash.slice(1));
+    if (nota) { nota.open = true; nota.scrollIntoView(); }
+  };
+  addEventListener("hashchange", abrir);
+  document.querySelectorAll('a[href^="#nota-"]').forEach((a) => a.addEventListener("click", () => { document.querySelector(a.hash).open = true; }));
+  abrir();
+})();
+
 if (ARI.descarga) {
   const boton = document.getElementById("descarga");
   boton.href = ARI.descarga;
